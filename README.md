@@ -26,7 +26,7 @@ Praticar conceitos fundamentais de programação e desenvolver habilidades de re
 ## Como Executar
 
 1. Baixe o arquivo `.sb3`
-2. Acesse https://scratch.mit.edu/
+2. Acesse https://scratch.mit.edu/projects/1332208776
 3. Clique em "Arquivo" → "Carregar do computador"
 4. Selecione o arquivo do projeto
 
